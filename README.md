@@ -4,11 +4,11 @@
 
 <br />
 
-<a href="https://deepaknagaraj.pages.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44" /></a>
+<a href="https://deepaknagaraj.pages.dev"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="68" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/the-deepaknagaraj/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
+<a href="https://www.linkedin.com/in/the-deepaknagaraj/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="68" /></a>
 &nbsp;
-<a href="https://gateway-ai.pages.dev"><img src="assets/btn-gateway.svg" alt="Gateway" height="44" /></a>
+<a href="https://gateway-ai.pages.dev"><img src="assets/btn-gateway.svg" alt="Gateway" height="68" /></a>
 
 </div>
 
